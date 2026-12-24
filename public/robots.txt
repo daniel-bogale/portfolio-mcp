@@ -1,0 +1,3 @@
+# Only AI clients use this address. The site itself is https://www.danielbogale.com
+User-agent: *
+Disallow: /
